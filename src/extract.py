@@ -7,7 +7,7 @@ BASE = "http://localhost:8000/v1/readings"
 MAX_RETRIES = 6
 BASE_DELAY = 1.0
 log = logging.getLogger("pipeline")
-
+# Retry: 429/503 və timeout-da eksponensial backoff + jitter, Retry-After-a hörmət
 def fetch_page(day, page, per_page=20):
     for attempt in range(1, MAX_RETRIES + 1):
         try:
