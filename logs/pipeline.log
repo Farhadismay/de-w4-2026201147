@@ -13,3 +13,22 @@
 2026-12-19 15:52:56,082 INFO day=2026-11-03 page=7 attempt=2 status=200
 2026-12-19 15:52:58,125 INFO day=2026-11-03 page=8 attempt=1 status=200
 2026-12-19 15:53:00,171 INFO day=2026-11-03 page=9 attempt=1 status=200
+2026-12-19 16:31:19,258 INFO day=2026-11-03 page=1 attempt=1 status=200
+2026-12-19 16:31:21,342 INFO day=2026-11-03 page=2 attempt=1 status=429
+2026-12-19 16:31:21,342 WARNING day=2026-11-03 page=2 retry status=429 wait=2.00
+2026-12-19 16:31:25,404 INFO day=2026-11-03 page=2 attempt=2 status=200
+2026-12-19 16:31:27,482 INFO day=2026-11-03 page=3 attempt=1 status=503
+2026-12-19 16:31:27,482 WARNING day=2026-11-03 page=3 retry status=503 wait=1.02
+2026-12-19 16:31:30,552 INFO day=2026-11-03 page=3 attempt=2 status=200
+2026-12-19 16:31:32,602 INFO day=2026-11-03 page=4 attempt=1 status=200
+2026-12-19 16:31:34,652 INFO day=2026-11-03 page=5 attempt=1 status=200
+2026-12-19 16:31:36,697 INFO day=2026-11-03 page=6 attempt=1 status=200
+2026-12-19 16:31:38,758 INFO day=2026-11-03 page=7 attempt=1 status=200
+2026-12-19 16:31:40,812 INFO day=2026-11-03 page=8 attempt=1 status=200
+2026-12-19 16:31:42,872 INFO day=2026-11-03 page=9 attempt=1 status=503
+2026-12-19 16:31:42,872 WARNING day=2026-11-03 page=9 retry status=503 wait=0.50
+2026-12-19 16:31:45,404 INFO day=2026-11-03 page=9 attempt=2 status=503
+2026-12-19 16:31:45,404 WARNING day=2026-11-03 page=9 retry status=503 wait=1.10
+2026-12-19 16:31:48,531 INFO day=2026-11-03 page=9 attempt=3 status=200
+2026-12-19 16:31:49,271 INFO silver day=2026-11-03 rows=144 file=silver\2026-11-03.parquet
+2026-12-19 16:31:49,300 INFO gold day=2026-11-03 rows=6

@@ -1,11 +1,14 @@
 import logging
 from src.extract import extract_day
+from src.transform import build_silver, build_gold
 
 logging.basicConfig(filename="logs/pipeline.log", level=logging.INFO,
                     format="%(asctime)s %(levelname)s %(message)s",
                     encoding="utf-8")
 
-rows = []
-for page in extract_day("2026-11-03"):
-    rows += page["items"]
-print(len(rows), "sətir")
+day = "2026-11-03"
+for _ in extract_day(day):
+    pass
+silver = build_silver(day)
+gold = build_gold(silver, day)
+print(gold)
