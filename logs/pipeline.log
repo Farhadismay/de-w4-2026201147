@@ -1,0 +1,15 @@
+2026-12-19 15:52:33,217 INFO day=2026-11-03 page=1 attempt=1 status=200
+2026-12-19 15:52:35,294 INFO day=2026-11-03 page=2 attempt=1 status=200
+2026-12-19 15:52:37,359 INFO day=2026-11-03 page=3 attempt=1 status=200
+2026-12-19 15:52:39,405 INFO day=2026-11-03 page=4 attempt=1 status=503
+2026-12-19 15:52:39,405 WARNING day=2026-11-03 page=4 retry status=503 wait=1.83
+2026-12-19 15:52:43,295 INFO day=2026-11-03 page=4 attempt=2 status=200
+2026-12-19 15:52:45,364 INFO day=2026-11-03 page=5 attempt=1 status=200
+2026-12-19 15:52:47,421 INFO day=2026-11-03 page=6 attempt=1 status=503
+2026-12-19 15:52:47,421 WARNING day=2026-11-03 page=6 retry status=503 wait=1.14
+2026-12-19 15:52:50,620 INFO day=2026-11-03 page=6 attempt=2 status=200
+2026-12-19 15:52:52,690 INFO day=2026-11-03 page=7 attempt=1 status=503
+2026-12-19 15:52:52,690 WARNING day=2026-11-03 page=7 retry status=503 wait=1.37
+2026-12-19 15:52:56,082 INFO day=2026-11-03 page=7 attempt=2 status=200
+2026-12-19 15:52:58,125 INFO day=2026-11-03 page=8 attempt=1 status=200
+2026-12-19 15:53:00,171 INFO day=2026-11-03 page=9 attempt=1 status=200
