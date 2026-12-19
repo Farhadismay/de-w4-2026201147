@@ -1,3 +1,4 @@
+# retry: exponential backoff + jitter + Retry-After
 import json, logging, random, time
 from pathlib import Path
 import requests
