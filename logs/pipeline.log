@@ -32,3 +32,15 @@
 2026-12-19 16:31:48,531 INFO day=2026-11-03 page=9 attempt=3 status=200
 2026-12-19 16:31:49,271 INFO silver day=2026-11-03 rows=144 file=silver\2026-11-03.parquet
 2026-12-19 16:31:49,300 INFO gold day=2026-11-03 rows=6
+2026-12-19 16:35:05,455 INFO day=2026-11-03 page=1 attempt=1 status=200
+2026-12-19 16:35:07,519 INFO day=2026-11-03 page=2 attempt=1 status=200
+2026-12-19 16:35:09,590 INFO day=2026-11-03 page=3 attempt=1 status=200
+2026-12-19 16:35:11,678 INFO day=2026-11-03 page=4 attempt=1 status=200
+2026-12-19 16:35:13,759 INFO day=2026-11-03 page=5 attempt=1 status=200
+2026-12-19 16:35:15,820 INFO day=2026-11-03 page=6 attempt=1 status=200
+2026-12-19 16:35:17,865 INFO day=2026-11-03 page=7 attempt=1 status=200
+2026-12-19 16:35:19,928 INFO day=2026-11-03 page=8 attempt=1 status=200
+2026-12-19 16:35:21,982 INFO day=2026-11-03 page=9 attempt=1 status=200
+2026-12-19 16:35:22,112 INFO silver day=2026-11-03 rows=144 file=silver\2026-11-03.parquet
+2026-12-19 16:35:22,128 INFO gold day=2026-11-03 rows=6
+2026-12-19 16:35:22,555 INFO load rows=6 total_in_table=6
